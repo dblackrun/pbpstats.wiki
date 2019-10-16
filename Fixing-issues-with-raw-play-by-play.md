@@ -149,3 +149,5 @@ to:
 ```
 ["0021800546", 312, 7, 3, 2, "8:52 PM", "3:46", null, null, "Covington Lane Violation", null, null, 5, 203496, "Robert Covington", 1610612750, "Minnesota", "Timberwolves", "MIN", 0, 0, null, null, null, null, null, 0, 0, null, null, null, null, null, 1]
 ```
+
+If you want to use this package to research something and don't want to manually fix all the issues with the raw play-by-play contact me and I can send you my edited copies.
